@@ -18,7 +18,12 @@ This Power BI project analyzes business profit, sales performance, and key busin
 ## Files Included
 - PROFIT ANALYSIS DASHBOARD.pbix
 - Dashboard Screenshot
-- Project Report (if available)
+- Project Report
+
+  ## Dashboard Preview
+
+![Profit Analysis Dashboard](dashboard.png)
+
 
 ## Author
 Darshan Vaniya
