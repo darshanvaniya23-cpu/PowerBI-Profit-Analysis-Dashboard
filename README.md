@@ -1,29 +1,33 @@
-# Profit Analysis Dashboard
+# 📊 Startup Profit Analysis Dashboard
 
 ## Overview
-This Power BI project analyzes business profit, sales performance, and key business metrics through an interactive dashboard.
+This Power BI dashboard analyzes startup profitability by comparing profit, R&D spending, marketing spend, and administrative expenses across different states.
+
+## Dashboard Preview
+
+![Startup Profit Analysis Dashboard](dashboard.png)
+
+## Key Insights
+- Total Profit: **5.60M**
+- Average Profit: **112.01K**
+- Total R&D Spend: **3.69M**
+- State-wise Profit Comparison
+- Expense Distribution Analysis
+- Investment Trend Comparison
+- Spending Breakdown by State
 
 ## Tools Used
 - Power BI
-- Excel / CSV
+- Microsoft Excel
 - Data Visualization
+- Data Analysis
 
-## Features
-- Profit Analysis
-- Sales Trend Analysis
-- KPI Cards
-- Interactive Filters
-- Business Insights
-
-## Files Included
-- PROFIT ANALYSIS DASHBOARD.pbix
-- Dashboard Screenshot
-- Project Report
-
-  ## Dashboard Preview
-
-![Profit Analysis Dashboard](dashboard.png)
-
+## Skills Demonstrated
+- KPI Dashboard Design
+- Business Intelligence
+- Interactive Slicers
+- Data Visualization
+- Trend Analysis
 
 ## Author
-Darshan Vaniya
+**Darshan Vaniya**
